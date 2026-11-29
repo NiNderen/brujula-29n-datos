@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "banner": "Las noticias y las posiciones de los partidos se actualizan a diario durante la campaña.",
   "news": [
     {
@@ -403,16 +403,6 @@
       "url": "https://www.infobae.com/espana/agencias/2026/11/18/sexto-dia-de-campana-sanchez-y-feijoo-sin-mitines-se-centran-en-preparar-el-cara-a-cara/"
     },
     {
-      "id": "vox-20261118-1",
-      "party": "vox",
-      "date": "2026-11-18",
-      "topic": "Votaciones",
-      "title": "Vox vota en contra de seis de los siete decretos convalidados en la Diputación Permanente",
-      "summary": "Según Infobae, apoyó solo el de ayudas por el accidente de Urda. Votó en contra, entre otros, del de ayudas a Ceuta (45,3 millones), el de dependencia y el de Seguridad Social.",
-      "source": "Infobae (agencias)",
-      "url": "https://www.infobae.com/espana/agencias/2026/11/18/la-diputacion-permanente-del-congreso-convalida-siete-decretos-ley-aprobados-en-precampana-con-apoyo-del-pp/"
-    },
-    {
       "id": "all-20261119-5",
       "party": "all",
       "date": "2026-11-19",
@@ -723,16 +713,6 @@
       "url": "https://cronicaglobal.elespanol.com/politica/20261122/junts-erc-pelean-pujol/1003742814168_0.html"
     },
     {
-      "id": "pp-20261122-1",
-      "party": "pp",
-      "date": "2026-11-22",
-      "topic": "Mitin",
-      "title": "Feijóo, en Murcia: «No quiero una España de bofetadas ni un país agresivo»",
-      "summary": "Según Lanza Digital, el mitin se celebró en la plaza del Cardenal Belluga con más de 7.000 asistentes según los organizadores. Feijóo dijo que no nombraría a amigos en el Gobierno sino a especialistas.",
-      "source": "Lanza Digital",
-      "url": "https://www.lanzadigital.com/nacional/feijoo-pide-votar-al-pp-por-el-cambio-no-quiero-una-espana-de-bofetadas-ni-un-pais-agresivo/"
-    },
-    {
       "id": "pp-20261122-2",
       "party": "pp",
       "date": "2026-11-22",
@@ -741,16 +721,6 @@
       "summary": "Según Europa Press, fuentes del PP afirman que más de 600.000 votantes han pasado del PSOE al PP desde octubre; es una estimación del propio partido. El PP prevé un debate a cuatro el jueves 26.",
       "source": "Infobae (Europa Press)",
       "url": "https://www.infobae.com/espana/agencias/2026/11/22/feijoo-apelara-al-voto-util-en-la-recta-final-para-ampliar-su-mayoria-tras-el-revulsivo-del-cara-a-cara/"
-    },
-    {
-      "id": "psoe-20261122-1",
-      "party": "psoe",
-      "date": "2026-11-22",
-      "topic": "Mitin",
-      "title": "Sánchez, en Murcia, pide una mayoría progresista de 176 escaños",
-      "summary": "Según teleSUR, el acto reunió a unas 10.000 personas en el Pabellón Príncipe de Asturias. Sánchez dijo que aspira a 176 escaños progresistas entre Congreso y Senado y auguró una participación del 75 %.",
-      "source": "teleSUR",
-      "url": "https://www.telesurtv.net/sanchez-llama-votar-contra-derecha-espana/"
     },
     {
       "id": "sumar-20261122-1",
@@ -1523,6 +1493,16 @@
       "url": "https://www.atlantico.net/espana/campana-electoral-29-n-cierra_1_20261127-4511712.html"
     },
     {
+      "id": "vox-20261127-3",
+      "party": "vox",
+      "date": "2026-11-27",
+      "topic": "Voto y abstención",
+      "title": "Abascal pide a los abstencionistas que comprueben en su colegio que «nadie ha votado por ellos»",
+      "summary": "En Tarancón (Cuenca), antes del cierre de campaña en Valencia, dijo que ha recorrido 35 provincias y resumió su propuesta en prioridad nacional, desregulación y rebaja fiscal y remigración, según El Debate.",
+      "source": "El Debate",
+      "url": "https://eldebate.com/espana/castilla-la-mancha/20261127/abascal-pide-abstencionistas-29n-comprueben-colegios-nadie-votado-ellos_485954.html"
+    },
+    {
       "id": "all-20261128-1",
       "party": "all",
       "date": "2026-11-28",
@@ -1541,6 +1521,26 @@
       "summary": "Según Estrella Digital, Interior informará de la participación a las 14:30 y 18:30 el domingo. El Español recoge que el plazo del voto por correo ha concluido y que Correos entregará los sobres a primera hora en las mesas.",
       "source": "El Español",
       "url": "https://www.elespanol.com/espana/20261128/elecciones-generales-directo-resultados-encuestas-ultima-hora-pedro-sanchez-psoe-pp-vox-espana-sondeos-partidos-2026-29n/1003744475855_10.html"
+    },
+    {
+      "id": "pp-20261128-1",
+      "party": "pp",
+      "date": "2026-11-28",
+      "topic": "Jornada de reflexión",
+      "title": "Feijóo pasa la jornada de reflexión en Ceuta",
+      "summary": "Según la cobertura en directo de Infobae del 28 de noviembre, el líder del PP pasó el sábado en Ceuta, un día después de cerrar campaña en Sevilla con Juanma Moreno.",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/11/28/la-jornada-de-reflexion-de-las-elecciones-generales-en-directo-los-planes-de-los-candidatos-a-la-presidencia-el-dia-antes-de-votar/"
+    },
+    {
+      "id": "psoe-20261128-1",
+      "party": "psoe",
+      "date": "2026-11-28",
+      "topic": "Jornada de reflexión",
+      "title": "Sánchez dedica la jornada de reflexión a hacer deporte, según Infobae",
+      "summary": "Tras cerrar campaña en la Caja Mágica de Madrid con el lema «movilización», el secretario general del PSOE no tuvo actos el sábado, según la cobertura de Infobae.",
+      "source": "Infobae",
+      "url": "https://www.infobae.com/espana/2026/11/28/la-jornada-de-reflexion-de-las-elecciones-generales-en-directo-los-planes-de-los-candidatos-a-la-presidencia-el-dia-antes-de-votar/"
     }
   ],
   "positions": {},
