@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "banner": "Las noticias y las posiciones de los partidos se actualizan a diario durante la campaña.",
   "news": [
     {
@@ -403,16 +403,6 @@
       "url": "https://www.infobae.com/espana/agencias/2026/11/18/sexto-dia-de-campana-sanchez-y-feijoo-sin-mitines-se-centran-en-preparar-el-cara-a-cara/"
     },
     {
-      "id": "all-20261119-5",
-      "party": "all",
-      "date": "2026-11-19",
-      "topic": "JEC",
-      "title": "La JEC abre expediente a Tellado por pedir «el voto útil» y rechaza la denuncia del PSOE por un vídeo con IA",
-      "summary": "Según Vozpópuli, la JEC estimó en parte denuncias de PSOE y Frente Amplio sobre Tellado y desestimó la del PSOE contra el PP por un vídeo con IA, al considerarlo sátira señalizada.",
-      "source": "Vozpópuli",
-      "url": "https://www.vozpopuli.com/espana/politica/elecciones-del-29-n-en-directo-cara-a-cara-entre-sanchez-y-feijoo-ultimo-dia-para-pedir-el-voto-por-correo-y-actos-de-campana.html"
-    },
-    {
       "id": "bng-20261119-1",
       "party": "bng",
       "date": "2026-11-19",
@@ -491,16 +481,6 @@
       "summary": "Según Vozpópuli, Abascal tuvo medios en Zamora y mitin vespertino en Gijón.",
       "source": "Vozpópuli",
       "url": "https://www.vozpopuli.com/espana/politica/elecciones-del-29-n-en-directo-cara-a-cara-entre-sanchez-y-feijoo-ultimo-dia-para-pedir-el-voto-por-correo-y-actos-de-campana.html"
-    },
-    {
-      "id": "all-20261120-1",
-      "party": "all",
-      "date": "2026-11-20",
-      "topic": "Debate",
-      "title": "Los partidos valoran el cara a cara; el debate a cuatro será el jueves 26",
-      "summary": "Según EFE, el PP dio un «cinco a cero» a Feijóo en los cinco bloques; Moncloa sostuvo que Sánchez buscó el voto indeciso. Sánchez y Feijóo coincidirán el domingo en Murcia, en mítines separados.",
-      "source": "Infobae (EFE)",
-      "url": "https://www.infobae.com/espana/agencias/2026/11/20/la-resaca-del-cara-a-cara-sanchez-feijoo-cierra-la-primera-semana-de-campana-29n/"
     },
     {
       "id": "all-20261120-2",
@@ -1541,6 +1521,26 @@
       "summary": "Tras cerrar campaña en la Caja Mágica de Madrid con el lema «movilización», el secretario general del PSOE no tuvo actos el sábado, según la cobertura de Infobae.",
       "source": "Infobae",
       "url": "https://www.infobae.com/espana/2026/11/28/la-jornada-de-reflexion-de-las-elecciones-generales-en-directo-los-planes-de-los-candidatos-a-la-presidencia-el-dia-antes-de-votar/"
+    },
+    {
+      "id": "all-20261130-1",
+      "party": "all",
+      "date": "2026-11-30",
+      "topic": "Resultados 29N",
+      "title": "Con el 99,23% escrutado, PP, Vox y UPN-PP suman 186 escaños, según El Español",
+      "summary": "El directo de El Español (actualizado a las 05:07 del 30-N) recoge PP 132, PSOE 116, Vox 52 y Frente Amplio 10, con UPN-PP 2. Son cifras provisionales; el escrutinio oficial está previsto para el 2 de diciembre.",
+      "source": "El Español",
+      "url": "https://www.elespanol.com/espana/20261129/resultados-elecciones-generales-2026-espana-escrutinio-en-directo-pedro-sanchez-pierde-vox/1003744472492_10.html"
+    },
+    {
+      "id": "all-20261130-2",
+      "party": "all",
+      "date": "2026-11-29",
+      "topic": "Participación",
+      "title": "La participación del 29N alcanza el 79,26%, la segunda más alta desde 1982",
+      "summary": "Según Moncloa.com, que cita el escrutinio difundido por ABC, votaron 30.491.940 personas sobre un censo de 38.616.949. El dato definitivo incluirá el voto de residentes en el exterior.",
+      "source": "Moncloa.com",
+      "url": "https://www.moncloa.com/2026/11/29/record-participacion-29n-elecciones-3477439/"
     }
   ],
   "positions": {},
